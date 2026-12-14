@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cznoptimizer.github.io/sitemap.xml
